@@ -1,4 +1,4 @@
-This is how to setup js-evaluator if you are using Gradle build tools older than version 7.
+This is how to add js-evaluator into your Android Studio project if you are using Gradle build tools older than version 7.
 
 1) Add `maven { url "https://jitpack.io" }` into **allprojects/repositories** section of your **project** build.gradle file. For example:
 
